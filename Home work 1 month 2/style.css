@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header_container{
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+}
+
+body{
+    background-color: black;
+}
+
+.header_picture{
+    width: 300px;
+    height: auto;
+}
+
+.header_h1{
+    font-size: 60px;
+    margin-right: 170px;
+    color: white;
+}                                                                                                           
+
+.img2{
+    width: 100%;
+    height: auto;
+}
+
+.p1{
+    font-size: 20px;
+    color: white;
+}
+
+.container_div{
+    width: 1100px;
+    height: auto;
+    display: flex;
+    margin: 30px 200px;
+    justify-content: center;
+}
+
+.Naruto{
+    width: 1000px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin: 40px 250px;
+    gap: 70px;
+}
+
+.Naruto_h1{
+    font-size: 100px;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.Naruto_p{
+        font-size: 20px;
+    color: white;
+}
+
+.Naruto_img{
+    width: 400px;
+    height: auto;
+    margin-right: 50px;
+}
+
+
+.Sasuke{
+    width: 1000px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin: 40px 250px;
+    gap: 70px;
+}
+
+.Sasuke_h1{
+    font-size: 100px;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.Sasuke_p{
+        font-size: 20px;
+    color: white;
+}
+
+.Sasuke_img{
+    width: 400px;
+    height: auto;
+    margin-right: 50px;
+}
+
+.Sakura_img{
+    width: 270px;
+    height: auto;
+}
+
+.Sakura{
+    width: 850px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin: 40px 400px;
+    gap: 70px;
+}
